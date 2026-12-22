@@ -1,0 +1,26 @@
+Runner,Kernel,Parameters,Method,Time change %,Prior run with same CPU model %,Flagged slower in prior run,Ryzen paired %,Ryzen reversed %,Ryzen same-build %
+linux-x64,ArrayMax,N=4194304,GeneratedSimd,51.4,,,0.197,1.303,-1.971
+linux-x64,CoherentBranch,Grouped=False,FullBranches,4.02,,,0.037,0.031,0.127
+linux-x64,RmqBuild,N=4096,GeneratedParallelSimd,10.13,,,0.068,0.342,0.012
+linux-x64,VectorAdd,N=16777216,Scalar,4.92,,,0.157,-2.767,3.614
+linux-x64-no-avx512,ByteSaturateAdd,N=65536,GeneratedSimd,8.07,,,0.484,0.475,0.228
+linux-x64-no-avx512,PackedFilter,MatchPercent=50,Packed,7.26,,,-5.577,7.713,-5.21
+linux-x64-no-avx512,Saxpy,N=16777216,Scalar,5.83,,,4.201,-0.132,0.342
+macos-arm64-neon,MatMul,N=256,GeneratedParallelSimd,38.54,-9.12,False,-5.111,0.706,1.198
+macos-arm64-neon,Saxpy,N=16777216,Scalar,23.32,-3.96,False,4.201,-0.132,0.342
+macos-arm64-neon,Saxpy,N=16777216,GeneratedSimd,20.03,3.55,False,-1.919,-2.001,-3.779
+macos-arm64-neon,ShortFixedPoint,N=4194304,Scalar,9.43,-0.05,False,-0.025,0.363,-0.272
+macos-arm64-neon,ShortFixedPoint,N=4194304,GeneratedSimd,32.84,-1.37,False,0.503,-0.87,0.064
+macos-arm64-neon,ShortSaturateMix,N=4194304,GeneratedSimd,18.52,2.31,False,1.443,-0.575,-0.769
+macos-arm64-neon,ShortSaturateMix,N=4194304,GeneratedParallelSimd,24.33,-1.6,False,-0.329,0.367,-0.039
+macos-arm64-neon,SinCos,N=1048576,GeneratedSimd,29.22,2.52,False,-0.366,-0.821,0.768
+windows-x64,RmqBuild,N=4096,GeneratedSimd,59.9,-32.79,False,0.876,0.039,0.087
+windows-x64-no-avx512,IntMix,N=4194304,GeneratedSimd,10.47,9.99,True,4.324,1.084,-2.013
+windows-x64-no-avx512,RmqBuild,N=65536,GeneratedParallelSimd,3.62,4.68,True,-1.668,2.845,-0.744
+windows-x64-no-avx512,RmqBuild,N=1048576,GeneratedSimd,10.66,5.21,True,5.896,0.037,-0.713
+windows-x64-no-avx512,RmqBuild,N=4194304,GeneratedParallelSimd,3.68,2.9,False,0.458,1.048,0.148
+windows-x64-no-avx512,RmqQuery,Queries=1048576,Scalar,3.16,7.52,False,1.033,0.065,-0.213
+windows-x64-no-avx512,Saxpy,N=16777216,GeneratedSimd,3.93,2.37,False,-1.919,-2.001,-3.779
+windows-x64-no-avx512,Saxpy,N=16777216,GeneratedParallelSimd,4.91,3.91,False,3.41,1.706,-0.164
+windows-x64-no-avx512,ShortFixedPoint,N=4194304,GeneratedSimd,5.7,4.97,True,0.503,-0.87,0.064
+windows-x64-no-avx512,VectorAdd,N=16777216,GeneratedParallelSimd,4.36,-3.43,False,-1.006,-0.209,1.289
